@@ -8,14 +8,24 @@
 
 /* About Section */
 .about {
-    position: relative;
+    /* position: relative;
     display: flex;
  
     justify-content: space-between;
     padding: 60px 80px;
-    background-color: rgb(113, 38, 163);
+    backgrou
     text-align: center;
+    height: 80vh; */
     height: 80vh;
+    background-image: url('img/b.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(19, 18, 18);
+    
 }
 
 
@@ -34,15 +44,18 @@
 }
 
 .about-text h2 {
-    font-size: 40px;
+    font-size: 49px;
     margin-bottom: 15px;
 }
 
 .about-text p {
+
     font-size: 16px;
     line-height: 1.8;
-     font-size: 17px;
+     font-size: 15px;
+     font-weight: 26;
     text-align: center;
+    color: rgb(241, 238, 238);
 }
 @media (max-width:360px){
    body {background-color: rgb(146, 4, 4);

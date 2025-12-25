@@ -36,7 +36,7 @@
 /* Hero Section */
 .hero {
     height: 80vh;
-    background-image: url('img/i.png');
+    background-image: url('img/q.png');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -48,11 +48,13 @@
 
 .hero-content h2 {
     font-size: 48px;
+    color: black;
 }
 
 .hero-content p {
     font-size: 20px;
     margin-top: 10px;
+    color: black;
 }
 
 /* Footer */
